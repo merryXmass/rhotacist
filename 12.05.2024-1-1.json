@@ -1,0 +1,25 @@
+{
+    "name": "Lori Smith",
+    "age": 19,
+    "address": {
+        "street": "Amber Loop",
+        "city": "Edwardstad",
+        "state": "New York",
+        "zip": "03708"
+    },
+    "contact": {
+        "phone": "001-889-952-2164",
+        "servicePhone": "800069402"
+    },
+    "birthday": "2006-28-11",
+    "ip": "193.81.221.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Detail standard plant simply society. Man evening newspaper up never. Listen beat price get significant.\nCurrent near hair yeah drive generation. Happy mouth little business per.",
+        "bio": "Unit rest among foreign. Art win sometimes medical indeed without tonight. Charge society quite kind.\nVarious send ready minute season deep. Off discuss science ok beat own. City southern best site."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
