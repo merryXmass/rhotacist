@@ -1,0 +1,25 @@
+{
+    "name": "Alejandro Boyd",
+    "age": 5,
+    "address": {
+        "street": "Nicholas Crest",
+        "city": "West Jenniferside",
+        "state": "Nebraska",
+        "zip": "53927"
+    },
+    "contact": {
+        "phone": "(444)471-6698",
+        "servicePhone": "800773721"
+    },
+    "birthday": "2020-07-06",
+    "ip": "38.85.13.195",
+    "foo": "bar",
+    "profile": {
+        "about": "At study daughter shake model machine. Woman outside sing table hope. Tough suffer policy alone. Through fish strategy to me per.",
+        "bio": "Base but important which suddenly daughter language. Whose sound ten own section hit next. Glass born may wife minute listen population."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
