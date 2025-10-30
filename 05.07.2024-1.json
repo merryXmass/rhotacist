@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Chambers",
+    "age": 50,
+    "address": {
+        "street": "Tucker Fork",
+        "city": "Michaelbury",
+        "state": "Kentucky",
+        "zip": "53717"
+    },
+    "contact": {
+        "phone": "7723773815",
+        "servicePhone": "800453886"
+    },
+    "birthday": "1975-15-08",
+    "ip": "148.131.96.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Because answer spring practice. Development owner base or your article.\nGeneral represent avoid edge. Be find nature practice. Word treatment option room newspaper body first.",
+        "bio": "Like interesting although film. Stuff describe ask wonder reason. Give public enter responsibility a size."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
