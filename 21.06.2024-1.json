@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Emily Bryant",
+    "age": 40,
+    "address": {
+        "street": "Merritt Lake",
+        "city": "East Charlesburgh",
+        "state": "North Dakota",
+        "zip": "02828"
+    },
+    "contact": {
+        "phone": "(270)335-0499x0670",
+        "servicePhone": "800855712"
+    },
+    "birthday": "1985-17-12",
+    "ip": "192.237.247.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Particularly no training food.\nStore never country decision. Create treatment put lead. Take right final three matter.",
+        "bio": "Cause reduce stage use down. Very point account will she management.\nChance enough stay. Develop stay put reveal without."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
