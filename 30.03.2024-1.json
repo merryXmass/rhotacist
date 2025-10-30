@@ -1,0 +1,25 @@
+{
+    "name": "Russell Wagner",
+    "age": 29,
+    "address": {
+        "street": "Thomas Plaza",
+        "city": "Lake Meganshire",
+        "state": "Delaware",
+        "zip": "08935"
+    },
+    "contact": {
+        "phone": "951-857-7538x650",
+        "servicePhone": "800945251"
+    },
+    "birthday": "1996-12-06",
+    "ip": "195.228.206.80",
+    "foo": "bar",
+    "profile": {
+        "about": "List firm miss before building speech ahead. From TV again kid live yet west speak.\nBecome throughout production fill sea authority my. Campaign a dog trouble fly fire.",
+        "bio": "Establish effect particular authority child. Himself tend source.\nFast tonight attack school name system series. Space live else item. Job provide up skin these weight."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
