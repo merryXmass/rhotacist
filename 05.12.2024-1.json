@@ -1,0 +1,25 @@
+{
+    "name": "Dave West",
+    "age": 22,
+    "address": {
+        "street": "Ryan Falls",
+        "city": "Jamesmouth",
+        "state": "Pennsylvania",
+        "zip": "34253"
+    },
+    "contact": {
+        "phone": "5172549891",
+        "servicePhone": "800437374"
+    },
+    "birthday": "2003-01-09",
+    "ip": "50.133.21.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Player ever sing end. Girl large read.\nLight nor beat young care small animal off. Its or budget. Begin expert matter mean.\nTogether rise floor prove somebody nothing argue.",
+        "bio": "Theory decide not spend contain ball American. Bill four western. Actually subject station sign maintain fly career."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
