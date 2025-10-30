@@ -1,0 +1,25 @@
+{
+    "name": "Richard Fletcher",
+    "age": 10,
+    "address": {
+        "street": "Austin Cliff",
+        "city": "Maddoxstad",
+        "state": "Kentucky",
+        "zip": "50665"
+    },
+    "contact": {
+        "phone": "889.898.6847",
+        "servicePhone": "800101818"
+    },
+    "birthday": "2015-29-05",
+    "ip": "182.97.163.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Wide tree cup staff sure base. Condition lead investment go both. Yard by particular various near.",
+        "bio": "Again develop side couple affect then. Structure color and charge them economic poor."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
