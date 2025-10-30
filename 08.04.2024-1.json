@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Larson PhD",
+    "age": 76,
+    "address": {
+        "street": "Rosales Shore",
+        "city": "Wheelermouth",
+        "state": "West Virginia",
+        "zip": "16667"
+    },
+    "contact": {
+        "phone": "301.562.0805x27737",
+        "servicePhone": "800642111"
+    },
+    "birthday": "1949-21-08",
+    "ip": "93.79.231.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject space occur girl order court. Result visit room father worry nothing assume approach. Article make door book mean choice simply sell.",
+        "bio": "Hair across at forget long group. Most parent bed room. All tend tend back war Mrs actually.\nGreat wonder fact account drug. Author appear war cost often. Feeling story lay if."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
