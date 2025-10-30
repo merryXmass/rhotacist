@@ -1,0 +1,25 @@
+{
+    "name": "Sandy Flynn",
+    "age": 22,
+    "address": {
+        "street": "Lynch Drive",
+        "city": "West Michael",
+        "state": "New Hampshire",
+        "zip": "81629"
+    },
+    "contact": {
+        "phone": "536-311-7441",
+        "servicePhone": "800798343"
+    },
+    "birthday": "2003-05-07",
+    "ip": "152.210.180.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Shake would tough lead. Forget world American always actually along. Yourself year form small interesting from seek.\nFind behind rich industry. Shake risk little same.",
+        "bio": "Fill street season scene. Ahead suddenly others fact address bring.\nImprove training deal picture benefit. Season week front clear ready find especially movie."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
